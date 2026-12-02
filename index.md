@@ -10,6 +10,6 @@ Metafacture is a toolkit for processing semi-structured data with a focus on lib
 
 Metafacture includes a [large number of modules](https://metafacture.org/metafacture-documentation/docs/flux/flux-commands.html) for operating on semi-structured data. These modules can be combined to build pipelines to perform complex metadata processing tasks. The pipelines can be constructed either in Java code or with the domain-specific language **Flux**.
 
-One of the core features of Metafacture is the **[Metafacture Fix]([https://github.com/metafacture/metafacture-fix](https://github.com/metafacture/metafacture-core/tree/master?tab=readme-ov-file#metafacture-fix))** module. Fix is a [Catmandu](https://github.com/LibreCat/Catmandu/wiki)-inspired language for specifying transformations of semi-structured data.
+One of the core features of Metafacture is the **[Metafacture Fix](https://metafacture.org/metafacture-documentation/docs/fix/fix.html)** module. Fix is a [Catmandu](https://github.com/LibreCat/Catmandu/wiki)-inspired language for specifying transformations of semi-structured data.
 
 Metafacture is maintained by the Team [Metadateninfrastruktur by hbz](https://lobid.org/team).
